@@ -1,0 +1,30 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.xiaopiao.patternprovidersave.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "patternprovidersave.refmap.json",
+  "mixins": [
+    "advancedae.AdvPatternProviderBlockMixin",
+    "advancedae.AdvPatternProviderEntityMixin",
+    "advancedae.AdvPatternProviderLogicMixin",
+    "advancedae.AdvPatternProviderPartMixin",
+    "advancedae.SmallAdvPatternProviderBlockMixin",
+    "ae2.AEBaseBlockEntityMixin",
+    "ae2.PartItemMixin",
+    "ae2.PatternProviderBlockEntityMixin",
+    "ae2.PatternProviderBlockMixin",
+    "ae2.PatternProviderLogicMixin",
+    "ae2.PatternProviderPartMixin",
+    "ae2extend.BlockExPatternProviderMixin",
+    "ae2extend.PartExPatternProviderMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
