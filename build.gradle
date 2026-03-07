@@ -175,8 +175,9 @@ dependencies {
 //        jarJar.ranged(it, "[0.5.0,)")
 //    }
 
-//    implementation files('libs/crazyae2addons-1.21.2-all.jar')
-
+//    implementation files('libs/megacells-forge-2.4.6-1.20.1.jar')
+    implementation fg.deobf("curse.maven:mega-cells-622112:6175008")
+    implementation fg.deobf("curse.maven:cloth-config-348521:5729105")
     implementation fg.deobf("curse.maven:glodium-957920:5226922")
     implementation fg.deobf("curse.maven:geckolib-388172:7025129")
     implementation fg.deobf("curse.maven:advancedae-1084104:7159779")
